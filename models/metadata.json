@@ -1,0 +1,16 @@
+{
+  "trained_at": "2025-11-09T08:59:04.574191Z",
+  "dataset_path": "data/crop_recommendation_4500.csv",
+  "dataset_sha256": "9f1bd398a0224bab6ec5a13550023123604d2330da158a5cb28d1e4c6de64010",
+  "n_rows": 4500,
+  "n_classes": 6,
+  "best_params": {
+    "rf__class_weight": "balanced_subsample",
+    "rf__max_depth": 10,
+    "rf__min_samples_leaf": 1,
+    "rf__min_samples_split": 5,
+    "rf__n_estimators": 300
+  },
+  "accuracy": 0.17333333333333334,
+  "balanced_accuracy": 0.1726241593299258
+}
